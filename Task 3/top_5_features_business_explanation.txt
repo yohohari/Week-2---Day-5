@@ -1,0 +1,13 @@
+Top 5 Features Explained in Business Terms
+
+After checking the bar chart above, here is what the key churn drivers mean for the business:
+
+1. Tenure: Customers who have been with the company for a shorter time are much more likely to leave. Action: Focus onboarding and early check-ins on new customers (first 6-12 months).
+
+2. Contract (Month-to-month vs Two year): Month-to-month customers have no lock-in and churn much faster than 1-year or 2-year contract customers. Action: Offer discounts or perks to move month-to-month users onto annual plans.
+
+3. InternetService (Fiber optic): Fiber optic customers often pay higher monthly bills and may leave if they feel the price or service quality doesn't match expectations. Action: Review fiber pricing, reliability, and customer support.
+
+4. TotalCharges / MonthlyCharges: Higher total/monthly spending is strongly tied to churn risk—especially when customers don't feel they are getting enough value. Action: Recommend right-sized bundles to high-bill customers before they cancel.
+
+5. PaymentMethod / TechSupport / OnlineSecurity: Customers without support/security add-ons or using friction-heavy payment methods are more likely to churn. Action: Promote auto-pay and bundle basic tech support or security for at-risk accounts.

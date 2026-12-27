@@ -1,0 +1,4 @@
+Model,Tuned,Test ROC-AUC,Test F1 (t=0.50),Precision (t=0.50),Recall (t=0.50)
+XGBoost,Yes,0.8454,0.6308,0.5209,0.7995
+Logistic Regression,Yes,0.8406,0.6149,0.506,0.7834
+Random Forest,No,0.8225,0.596,0.5584,0.639

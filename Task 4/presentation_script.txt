@@ -1,0 +1,61 @@
+5-MINUTE PRESENTATION VOICEOVER SCRIPT
+Task 2: Final Predictions and Report (Telco Customer Churn)
+============================================================
+
+[0:00 - 0:45] Slide 1: Problem & Goal
+-------------------------------------
+Hello everyone! Today I am presenting Task 2: Final Predictions and Report
+for our Telco Customer Churn project.
+Customer churn is a major problem for telecom companies because losing an
+existing customer costs much more than keeping one. Our goal is to predict
+which customers are likely to cancel their service, so the retention team
+can reach out early with targeted offers.
+
+
+[0:45 - 1:30] Slide 2: Data & Approach
+--------------------------------------
+For this project, we used the Telco Customer Churn dataset, split into
+5,634 training rows and 1,409 held-out test rows, with 19 customer features
+such as tenure, contract type, internet service, and monthly charges.
+We built a clean scikit-learn pipeline that handles missing values with
+SimpleImputer, scales numeric columns with StandardScaler, and encodes
+categorical columns with OneHotEncoder.
+Based on our previous model comparison, we chose XGBoost as our final
+model, and we used scale_pos_weight to handle class imbalance in the data.
+
+
+[1:30 - 2:45] Slide 3: Final Results
+------------------------------------
+Now let's look at the final evaluation on the held-out test set, which we
+ran only once to keep the results honest.
+On the screen you can see final_evaluation_charts.png, showing both the
+Confusion Matrix and the ROC Curve.
+Our XGBoost model achieved strong ROC-AUC and a balanced F1 score, showing
+that it separates churners from non-churners well and catches most of the
+customers who are at risk of leaving.
+
+
+[2:45 - 3:45] Slide 4: Deployment Demo
+--------------------------------------
+To make this model usable in real life, we saved the entire preprocessing
+and XGBoost pipeline using joblib as churn_model.joblib.
+We also wrote a simple script called predict_new.py. When you pass a CSV
+file of new customers to this script, it loads the saved model, calculates
+each customer's churn probability, and saves the results to predictions.csv
+with both the probability and the Yes/No prediction.
+
+
+[3:45 - 5:00] Slide 5: SHAP Bonus & Next Steps
+----------------------------------------------
+For the bonus challenge, we used SHAP values to explain 3 individual
+customer predictions, shown in shap_3_customers.png. Red bars show features
+that increase churn risk, and blue bars show features that decrease it.
+This helps the business understand why a specific customer was flagged.
+
+Finally, our key limitations are class imbalance, missing call-center or
+satisfaction data, and the fact that this is a static snapshot in time.
+Our main recommendations are to focus retention offers on month-to-month,
+short-tenure, and high-charge customers, encourage longer contracts, and
+retrain the model quarterly with fresh data.
+
+Thank you for listening!
